@@ -48,3 +48,24 @@
 ## 저작권
 
 이 저장소의 콘텐츠는 **CC BY-NC-ND 4.0** 라이선스로 제공됩니다 — 출처 표시 시 비영리 목적의 공유는 자유이며, 상업적 이용과 변형은 금지됩니다. 상세는 [LICENSE.md](LICENSE.md)를 참조하십시오. 링크된 FDA·연방관보 등 공식 문서는 각 기관의 퍼블릭 도메인/저작권 정책을 따릅니다.
+
+## 같은 시리즈의 다른 책 판매처
+
+한글판
+
+| | 전자책(PDF) | 종이책 | 양장본 |
+|---|---|---|---|
+| 1권 과학 계산 with R | [유페이퍼](https://acct.upaper.kr/content/1231125) | [부크크](https://bookk.co.kr/bookStore/6aebefdb9bb0a9dca3af5595) | [교보문고](https://product.kyobobook.co.kr/detail/S000221982676) |
+| 2권 임상시험에서의 과학적 추론 with R | [유페이퍼](https://acct.upaper.kr/content/1227263) | [부크크](https://bookk.co.kr/bookStore/6ae06cf0d1c84bc1ef4d5e2b) | [교보문고](https://product.kyobobook.co.kr/detail/S000221982675) |
+| 3권 약동학 with R | [유페이퍼](https://acct.upaper.kr/content/1227314) | [부크크](https://bookk.co.kr/bookStore/6ae06dbb82752d7f91e2ded7) | [교보문고](https://product.kyobobook.co.kr/detail/S000221982674) |
+| 4권 계량약리학 with NONMEM and R | [유페이퍼](https://acct.upaper.kr/content/1227387) | [부크크](https://bookk.co.kr/bookStore/6ae06e0b0f224321fe904bac) | [교보문고](https://product.kyobobook.co.kr/detail/S000221982672) |
+
+영문판
+
+| | 전자책(Kindle) | 종이책 | 양장본 |
+|---|---|---|---|
+| 2권 Scientific Inference in Clinical Trials with R | [Amazon](https://www.amazon.com/dp/B0HCKL3PTZ) | [Lulu Bookstore](https://www.lulu.com/shop/kyun-seop-bae/scientific-inference-in-clinical-trials-with-r/paperback/product-yv6pgg5.html) | [Lulu Bookstore](https://www.lulu.com/shop/kyun-seop-bae/scientific-inference-in-clinical-trials-with-r/hardcover/product-575z8wq.html) |
+| 3권 Pharmacokinetics with R | [Amazon](https://www.amazon.com/dp/B0H287F3C4) | [Lulu Bookstore](https://www.lulu.com/shop/kyun-seop-bae/pharmacokinetics-with-r/paperback/product-84825q7.html) | [Lulu Bookstore](https://www.lulu.com/shop/kyun-seop-bae/pharmacokinetics-with-r/hardcover/product-gjkwd9w.html) |
+| 4권 Pharmacometrics with NONMEM and R | [Amazon](https://www.amazon.com/dp/B0HR3DDCTQ) | [Lulu Bookstore](https://www.lulu.com/shop/kyun-seop-bae/pharmacometrics-with-nonmem-and-r/paperback/product-e7v9ddm.html) | [Lulu Bookstore](https://www.lulu.com/shop/kyun-seop-bae/pharmacometrics-with-nonmem-and-r/hardcover/product-yv6pgr5.html) |
+
+ISBN 과 다른 판매처는 각 권의 저장소 README 에 있습니다. 저장소 주소는 [README.md](README.md) 의 끝에 있습니다.

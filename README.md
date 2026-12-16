@@ -85,3 +85,24 @@ usable without Korean.
 | 2 Scientific Inference in Clinical Trials with R | <https://github.com/AMC-CPT/CTDA> |
 | 3 Pharmacokinetics with R | <https://github.com/AMC-CPT/PKwR> |
 | 4 Pharmacometrics with NONMEM and R | <https://github.com/AMC-CPT/PMx> |
+
+## Where to buy the other books in the series
+
+Korean editions:
+
+| | E-book (PDF) | Paperback | Hardcover |
+|---|---|---|---|
+| 1 Scientific Computation with R | [Upaper](https://acct.upaper.kr/content/1231125) | [Bookk](https://bookk.co.kr/bookStore/6aebefdb9bb0a9dca3af5595) | [Kyobo Book Centre](https://product.kyobobook.co.kr/detail/S000221982676) |
+| 2 Scientific Inference in Clinical Trials with R | [Upaper](https://acct.upaper.kr/content/1227263) | [Bookk](https://bookk.co.kr/bookStore/6ae06cf0d1c84bc1ef4d5e2b) | [Kyobo Book Centre](https://product.kyobobook.co.kr/detail/S000221982675) |
+| 3 Pharmacokinetics with R | [Upaper](https://acct.upaper.kr/content/1227314) | [Bookk](https://bookk.co.kr/bookStore/6ae06dbb82752d7f91e2ded7) | [Kyobo Book Centre](https://product.kyobobook.co.kr/detail/S000221982674) |
+| 4 Pharmacometrics with NONMEM and R | [Upaper](https://acct.upaper.kr/content/1227387) | [Bookk](https://bookk.co.kr/bookStore/6ae06e0b0f224321fe904bac) | [Kyobo Book Centre](https://product.kyobobook.co.kr/detail/S000221982672) |
+
+English editions:
+
+| | E-book (Kindle) | Paperback | Hardcover |
+|---|---|---|---|
+| 2 Scientific Inference in Clinical Trials with R | [Amazon](https://www.amazon.com/dp/B0HCKL3PTZ) | [Lulu Bookstore](https://www.lulu.com/shop/kyun-seop-bae/scientific-inference-in-clinical-trials-with-r/paperback/product-yv6pgg5.html) | [Lulu Bookstore](https://www.lulu.com/shop/kyun-seop-bae/scientific-inference-in-clinical-trials-with-r/hardcover/product-575z8wq.html) |
+| 3 Pharmacokinetics with R | [Amazon](https://www.amazon.com/dp/B0H287F3C4) | [Lulu Bookstore](https://www.lulu.com/shop/kyun-seop-bae/pharmacokinetics-with-r/paperback/product-84825q7.html) | [Lulu Bookstore](https://www.lulu.com/shop/kyun-seop-bae/pharmacokinetics-with-r/hardcover/product-gjkwd9w.html) |
+| 4 Pharmacometrics with NONMEM and R | [Amazon](https://www.amazon.com/dp/B0HR3DDCTQ) | [Lulu Bookstore](https://www.lulu.com/shop/kyun-seop-bae/pharmacometrics-with-nonmem-and-r/paperback/product-e7v9ddm.html) | [Lulu Bookstore](https://www.lulu.com/shop/kyun-seop-bae/pharmacometrics-with-nonmem-and-r/hardcover/product-yv6pgr5.html) |
+
+The ISBNs and the other bookstores are listed in each book's repository.
